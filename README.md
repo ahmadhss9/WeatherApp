@@ -1,7 +1,7 @@
 # WeatherApp 🌤️
 
-> **Step 93** — Project overview  
-> A polished Android weather app that delivers live conditions, an hourly strip, and a full 7-day forecast for any city on Earth — all with zero API keys required.
+> **Step 93** Project overview  
+> A polished Android weather app that delivers live conditions, an hourly strip, and a full 7-day forecast for any city on Earth -- all with zero API keys required.
 
 ---
 
