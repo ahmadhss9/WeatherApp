@@ -78,7 +78,7 @@ app/
 ### Clone & Open
 
 ```bash
-git clone https://github.com/<your-username>/WeatherApp.git
+git clone https://github.com/ahmadhss9/WeatherApp.git
 cd WeatherApp
 ```
 
