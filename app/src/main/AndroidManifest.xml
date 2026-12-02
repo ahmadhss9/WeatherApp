@@ -3,7 +3,7 @@
     xmlns:tools="http://schemas.android.com/tools">
     <uses-permission android:name="android.permission.INTERNET" />
 
-    <uses-permission android:name="android.permission.ACCESS_NETWORK_STATE" />  <!-- Step 74 -->
+    <uses-permission android:name="android.permission.ACCESS_NETWORK_STATE" />
 
     <uses-permission android:name="android.permission.ACCESS_COARSE_LOCATION" />
 
@@ -18,7 +18,7 @@
         android:description="@string/app_description"
         android:roundIcon="@drawable/img"
         android:supportsRtl="true"
-        android:theme="@style/Theme.WeatherApp"><!-- Step 92: description shown in app info settings -->
+        android:theme="@style/Theme.WeatherApp">
         <activity
             android:name=".MainActivity"
             android:exported="true"

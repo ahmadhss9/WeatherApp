@@ -1,6 +1,6 @@
 package com.example.weatherapp;
 
-// MainActivity — single screen. Steps done here: 26 request, 27 save response,
+// MainActivity single screen. Steps done here: 26 request, 27 save response,
 // 28 failures, 29 log, 30 display live temperature.
 
 import android.os.Bundle;
